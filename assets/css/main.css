@@ -10,12 +10,73 @@ a {
   color: inherit;
 }
 
+.grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.grid-item {
+  flex: 1;
+  min-width: 300px;
+}
+
 .card {
   background-color: #0066cc;
   color: #f8f9fa;
   padding: 1rem;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .card {
+    background-color: violet;
+  }
+}
+@media (min-width: 992px) {
+  .card {
+    background-color: green;
+  }
 }
 .card__title {
   font-size: 1.25rem;
+}
+@media (min-width: 768px) {
+  .card__title {
+    font-size: 1.5rem;
+  }
+}
+@media (min-width: 992px) {
+  .card__title {
+    font-size: 2.125rem;
+  }
+}
+.card__title {
   margin-bottom: 0.5rem;
+}
+
+.nav {
+  height: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.nav__list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+@media (min-width: 768px) {
+  .nav__list {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}
+
+.dark {
+  background-color: black;
+  color: white;
 }

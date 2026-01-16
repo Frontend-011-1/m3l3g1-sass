@@ -8,12 +8,31 @@ $neutral-gray-100: #f8f9fa;
 $neutral-gray-200: #d1d1d1;
 $neutral-black: #000;
 
+// Colores en Map
+$colors: (
+  'primary': (
+    'base': #0066cc,
+    'dark': #004c99,
+    'light': #4d94ff,
+    'accent': violet,
+  ),
+);
+
 // Spacing
 $spacing-xs: 0.25rem;
 $spacing-sm: 0.5rem;
 $spacing-md: 1rem;
 $spacing-lg: 1.5rem;
 $spacing-xl: 2rem;
+
+// Variante Spacing como Map
+$spacing: (
+  'xs': 0.25rem,
+  'sm': 0.5rem,
+  'md': 1rem,
+  'lg': 1.5rem,
+  'xl': 2rem,
+);
 
 // Tipografias tamaño
 $font-size-xs: 0.75rem;

@@ -1,12 +1,27 @@
 @use '../abstracts/variables';
+@use '../abstracts/mixins';
 // Namespaces: se le asigna un nombre al parcial
 
 .card {
   background-color: variables.$primary-base;
   color: variables.$neutral-gray-100;
   padding: variables.$spacing-md;
+  width: 100%;
+
+  // Media queries
+  @include mixins.respond-to(md) {
+    // @content
+    background-color: map-get(variables.$colors, 'primary', 'accent');
+  }
+
+  @include mixins.respond-to(lg) {
+    background-color: green;
+  }
+
   &__title {
-    font-size: variables.$font-size-lg;
-    margin-bottom: variables.$spacing-sm;
+    @include mixins.responsive-font-size(variables.$font-size-lg);
+    & {
+      margin-bottom: variables.$spacing-sm;
+    }
   }
 }
