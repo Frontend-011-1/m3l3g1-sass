@@ -1,0 +1,12 @@
+@use '../abstracts/variables';
+// Namespaces: se le asigna un nombre al parcial
+
+.card {
+  background-color: variables.$primary-base;
+  color: variables.$neutral-gray-100;
+  padding: variables.$spacing-md;
+  &__title {
+    font-size: variables.$font-size-lg;
+    margin-bottom: variables.$spacing-sm;
+  }
+}

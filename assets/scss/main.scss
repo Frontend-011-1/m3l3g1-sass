@@ -1,0 +1,18 @@
+// main.scss Manifest file
+/* No omite este tipo de comentario */
+
+// abstracts
+@use './abstracts/variables';
+// vendors
+
+// base
+@use './base/reset';
+
+// layout
+
+// components
+@use './components/card';
+
+// pages
+
+// themes

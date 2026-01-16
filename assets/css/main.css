@@ -1,0 +1,21 @@
+/* No omite este tipo de comentario */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card {
+  background-color: #0066cc;
+  color: #f8f9fa;
+  padding: 1rem;
+}
+.card__title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
